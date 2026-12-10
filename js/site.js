@@ -3,6 +3,8 @@ export const LINKS = {
   discord: "https://discord.gg/uubT9dKxT",
   instagram: "https://instagram.com/electriccrewlgbtq",
   vrchat: "https://vrc.group/ELCREW.6140",
+  // bbno$ VRChat NYE 2027: free ticket via our invite link (both people get the special gift)
+  nye: "https://www.discovervr.chat/nye/unZTNX70",
   trevor: "https://www.thetrevorproject.org",
   // The old site listed TikTok as @electriccrewlgbtq but never had a working link. Paste the real profile URL
   // here (for example https://www.tiktok.com/@yourname) and it shows up in the footer and on Contact.
