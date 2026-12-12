@@ -1,6 +1,6 @@
 // Shared header, footer, theme toggle and small helpers. Edit LINKS and NAV once; every page updates.
 export const LINKS = {
-  discord: "https://discord.gg/uubT9dKxT",
+  discord: "https://discord.gg/rVGBpw83x",
   instagram: "https://instagram.com/electriccrewlgbtq",
   vrchat: "https://vrc.group/ELCREW.6140",
   // bbno$ VRChat NYE 2027: free ticket via our invite link (both people get the special gift)
