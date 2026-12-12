@@ -5,6 +5,9 @@ export const LINKS = {
   vrchat: "https://vrc.group/ELCREW.6140",
   // bbno$ VRChat NYE 2027: free ticket via our invite link (both people get the special gift)
   nye: "https://www.discovervr.chat/nye/unZTNX70",
+  vrcpop: "https://vrcpop.com/club/grp_115ac9d6-6039-4bee-be1d-c48f3b52ae55",
+  vrcpopNye: "https://vrcpop.com/event/3005",
+  vrctl: "",
   trevor: "https://www.thetrevorproject.org",
   // The old site listed TikTok as @electriccrewlgbtq but never had a working link. Paste the real profile URL
   // here (for example https://www.tiktok.com/@yourname) and it shows up in the footer and on Contact.
@@ -57,6 +60,8 @@ function footer() {
     <div><h4>Find us</h4><ul>
       <li><a href="${LINKS.discord}" target="_blank" rel="noopener">Discord</a></li>
       <li><a href="${LINKS.vrchat}" target="_blank" rel="noopener">VRChat group</a></li>
+      <li><a href="${LINKS.vrcpop}" target="_blank" rel="noopener">VRCPop</a></li>
+      ${LINKS.vrctl ? `<li><a href="${LINKS.vrctl}" target="_blank" rel="noopener">VRC Timeline</a></li>` : ""}
       <li><a href="${LINKS.instagram}" target="_blank" rel="noopener">Instagram</a></li>
       ${LINKS.tiktok ? `<li><a href="${LINKS.tiktok}" target="_blank" rel="noopener">TikTok</a></li>` : ""}
       <li><a href="${LINKS.trevor}" target="_blank" rel="noopener">The Trevor Project</a></li></ul></div>

@@ -49,9 +49,9 @@
         <span class="tag volt">New Year's Eve · Dec 31</span>
         <h2 style="font-size:clamp(1.9rem,4vw,2.6rem)">Ring in 2027 with Electric Crew</h2>
         <p class="mono" style="font-size:.92rem">Thursday Dec 31 · 11:40 PM ET (8:40 PM PT) · live in VRChat</p>
-        <p>The bbno$ Internet Explorer Tour is live in VRChat on New Year's Eve, free on PC, VR and phone, no headset needed. Electric Crew will be attending, hosting an instance, and gifting VRC shop items if you are here.</p>
+        <p>The bbno$ Internet Explorer Tour is live in VRChat on New Year's Eve, free on PC, VR and phone, no headset needed. Electric Crew is co-hosting a group instance with Meta Bay (MBWorlds) in the New Year's Eve world and gifting VRC shop items to everyone who parties with us. World opens 11:30 PM ET. Join either group to get in: ELCREW.6140 or MBWORL.9564.</p>
         <p>Claim your free ticket through our invite link and we both get the special gift.</p>
-        <div class="row" style="gap:12px;flex-wrap:wrap"><a class="btn primary" id="nye-ticket" href="#" target="_blank" rel="noopener">Get your free ticket</a><a class="btn ghost" id="nye-discord" href="#" target="_blank" rel="noopener">Join our Discord</a></div>
+        <div class="row" style="gap:12px;flex-wrap:wrap"><a class="btn primary" id="nye-ticket" href="#" target="_blank" rel="noopener">Get your free ticket</a><a class="btn ghost" id="nye-discord" href="#" target="_blank" rel="noopener">Join our Discord</a><a class="btn ghost" id="nye-vrcpop" href="#" target="_blank" rel="noopener">See it on VRCPop</a></div>
         <p style="font-size:.82rem">Community meetup. Not affiliated with or endorsed by bbno$ or VRChat.</p>
       </div>
     </article>
@@ -83,7 +83,7 @@
   import { LINKS, esc } from "./js/site.js";
   import { NIGHTS, RECURRING } from "./js/content.js";
   document.getElementById("cta-discord").href = LINKS.discord;
-  document.getElementById("nye-ticket").href = LINKS.nye; document.getElementById("nye-discord").href = LINKS.discord;
+  document.getElementById("nye-ticket").href = LINKS.nye; document.getElementById("nye-discord").href = LINKS.discord; document.getElementById("nye-vrcpop").href = LINKS.vrcpopNye;
   document.getElementById("nights").innerHTML = NIGHTS.map(n => `
     <article class="card night" style="--accent:${n.accent}"><div class="band"></div><div class="body">
       <h3>${esc(n.title)}</h3><p><b style="color:var(--ink)">${esc(n.tagline)}</b></p><p>${esc(n.text)}</p>
@@ -91,7 +91,7 @@
   document.getElementById("upcoming").innerHTML = RECURRING.map(e => `
     <article class="card"><span class="tag volt">${esc(e.tag)}</span><h3>${esc(e.title)}</h3><p class="mono" style="font-size:.88rem">${esc(e.when)}</p><p>${esc(e.where)}</p></article>`).join("");
   document.getElementById("join-links").innerHTML = [
-    ["Discord", "Event updates and crew chat", LINKS.discord], ["VRChat group", "Nightly hangouts", LINKS.vrchat], ["Instagram", "@electriccrewlgbtq", LINKS.instagram],
+    ["Discord", "Event updates and crew chat", LINKS.discord], ["VRChat group", "Nightly hangouts", LINKS.vrchat], ["VRCPop", "Our club page and event listings", LINKS.vrcpop], ["Instagram", "@electriccrewlgbtq", LINKS.instagram],
   ].map(([a, b, h]) => `<a href="${h}" target="_blank" rel="noopener"><span>${a}</span><small>${b}</small></a>`).join("");
 </script>
 </body></html>

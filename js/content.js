@@ -6,6 +6,8 @@ export const NIGHTS = [
   { id: "karaoke", title: "Karaoke Night", tagline: "Sing your heart out.", when: "Every Thursday", text: "Grab the mic, cheer on the crew and make a little noise together in VRChat.", accent: "#f0368f" },
 ];
 export const RECURRING = [
+  { title: "Electric Crew & Meta Bay at bbno$ Live in VRChat NYE", when: "Thursday Dec 31, 11:40 PM ET", where: "VRChat, New Year's Eve world, our group instance", tag: "NYE" },
+  { title: "Horoscope Raves 2027: Capricorn", when: "Saturday Jan 2, 11 PM to 3 AM ET", where: "VRChat, Celestial Lounge", tag: "Next rave" },
   { title: "Celestial Lounge Horoscope DJ Sets", when: "First Saturday of every month", where: "VRChat, Celestial Lounge", tag: "Monthly" },
   { title: "Nightly hangouts and gameplay", when: "Every night, 8:30 PM PST", where: "VRChat", tag: "Recurring" },
   { title: "5th Annual Metaverse Pride", when: "Date to be announced", where: "VRChat, Sunset Voyage", tag: "Annual" },
@@ -58,6 +60,12 @@ export const CELESTIAL = {
       { time: "1:00 AM", dj: "Pandatron" },
       { time: "2:00 AM", dj: "DJ Raver Teddy" },
     ],
+    "2027-01": [
+      { time: "11:00 PM", dj: "Open, book a set" },
+      { time: "12:00 AM", dj: "Open, book a set" },
+      { time: "1:00 AM", dj: "Open, book a set" },
+      { time: "2:00 AM", dj: "Open, book a set" },
+    ],
   },
   // Optional per-month details: title, genres, hours, poster.
   details: {
@@ -66,6 +74,11 @@ export const CELESTIAL = {
       genres: "Progressive house / DnB / Melodic / Trance",
       hours: "11 PM to 3 AM EST · 4 x 60 min · PC + Quest",
       poster: "assets/celestial-dec-2026.webp?v=2",
+    },
+    "2027-01": {
+      title: "Horoscope Raves 2027: Capricorn",
+      genres: "Hardstyle / Hardgroove / Techstep",
+      hours: "11 PM to 3 AM EST · 4 x 60 min · PC + Quest",
     },
   },
 };
