@@ -26,7 +26,7 @@ Bookings made in Discord appear on the site instantly; bookings made on the site
 1. https://discord.com/developers/applications → **New Application** → name `Electric Crew Bookings`.
 2. **Bot** tab → **Reset Token** → copy it. (No privileged intents needed.)
 3. **OAuth2 → URL Generator**: scopes `bot` + `applications.commands`; bot permissions: *Send Messages, Embed Links, Read Message History*. Open the generated URL and add the bot to your server.
-4. In `bot/`: copy `.env.example` → `.env` and fill in `DISCORD_TOKEN`, `DISCORD_CLIENT_ID` (General Information → Application ID), `DISCORD_GUILD_ID` (right-click server → Copy Server ID; enable Developer Mode in Discord settings if you don't see it), `ORGANIZER_ROLE` (the role allowed to create events), and `SITE_URL` (e.g. `https://electriccrewvr.xyz/bookings`).
+4. In `bot/`: copy `.env.example` → `.env` and fill in `DISCORD_TOKEN`, `DISCORD_CLIENT_ID` (General Information → Application ID), `DISCORD_GUILD_ID` (right-click server → Copy Server ID; enable Developer Mode in Discord settings if you don't see it), `ORGANIZER_ROLE` (the role allowed to create events), and `SITE_URL` (e.g. `https://ygmackilla.github.io/electric-crew-website/bookings.html`).
 5. Run it:
    ```bash
    cd bot
